@@ -14,11 +14,6 @@ Gakken Plus, a Japanese education company, contributed designs, the new color sc
 
 Related Websites
 ----------------
-http://www.larryscripp.net/
-
-http://centerformie.org/
-
-http://music-in-education.org/
 
 http://www.richardhermann.net/
 
